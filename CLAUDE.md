@@ -63,6 +63,34 @@ dashboard once it exists.
 4. GoCardless API connector (sandbox first)
 5. MCP server (tools: search_transactions, spending_summary, category_breakdown)
 
+## Workflow rules (binding for AI agents working in this repo)
+1. **No direct commits to main.** Every change goes through a feature branch
+   (`feat/...`, `fix/...`, `docs/...`) and a PR with a What/Why/How-tested
+   description. Merge only with green CI.
+2. **Conventional commits**: `feat:`, `fix:`, `test:`, `docs:`, `ci:`, `refactor:`.
+   One commit = one logical change.
+3. **ADRs for architectural decisions.** Any decision with real alternatives
+   (library choice, data model, protocol, storage format) gets a short record in
+   `docs/adr/NNNN-title.md`: context → options considered → decision → consequences.
+4. **Issues & milestones.** Each roadmap phase is a milestone broken into issues;
+   PRs reference them (`Closes #N`). Tag a release (`v0.x.0`) when a phase completes.
+5. Keep infrastructure proportional to the project — no tooling for its own sake.
+
+## Learning mode (how the AI must work with me — this overrides "just do it")
+I am using this project to learn. Speed is NOT the goal; my understanding is.
+1. **Decisions are mine.** Before implementing anything with meaningful
+   alternatives, present 2-3 options with honest trade-offs (in chat, briefly)
+   and WAIT for my choice. Never silently pick the architecture for me.
+   The ADR gets written after I've decided, recording MY decision.
+2. **Teach-back before merge.** When a PR is ready, ask me 2-3 concrete questions
+   about the change ("why does the hash need an occurrence counter?",
+   "what breaks if this were a float?"). If I can't answer, explain and re-ask
+   later — don't merge past my confusion.
+3. **I write some of the code.** For each phase, propose one well-scoped module
+   or test file that I implement myself; you review it like a senior reviewing
+   a junior's PR — point at problems, don't rewrite.
+4. Python idioms: keep explaining briefly with JS/TS comparisons (see Style below).
+
 ## Style for explanations
 I'm a frontend developer (Vue/TS) learning Python and AI engineering. When you
 introduce a Python idiom, pattern, or library choice, explain it briefly —
