@@ -75,6 +75,15 @@ dashboard once it exists.
 4. **Issues & milestones.** Each roadmap phase is a milestone broken into issues;
    PRs reference them (`Closes #N`). Tag a release (`v0.x.0`) when a phase completes.
 5. Keep infrastructure proportional to the project — no tooling for its own sake.
+6. **Process audit — check ME.** At the start of every session in this repo (and
+   before starting any new phase), the AI must verify and call out violations:
+   - `git log origin/main --first-parent --oneline -15` — any commits that
+     landed on main without a PR (except the initial bootstrap commits)?
+   - `git tag` vs the roadmap — is there a completed phase without a `v0.x.0`
+     tag and GitHub release? If yes, remind me to cut it.
+   - Any merged PR without a linked issue, or stale open PRs/branches?
+   Report findings in one short paragraph; nag me until fixed. Being checked is
+   the point — do not politely skip this.
 
 ## Learning mode (how the AI must work with me — this overrides "just do it")
 I am using this project to learn. Speed is NOT the goal; my understanding is.
