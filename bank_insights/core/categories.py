@@ -29,3 +29,26 @@ class Category(StrEnum):
     INCOME = "income"
     TRANSFER = "transfer"
     OTHER = "other"
+
+
+# One-line definitions used verbatim in the categorization prompt and shown to
+# human labelers — model and labelers must work from the same instructions,
+# otherwise eval "accuracy" measures prompt/label disagreement, not model quality.
+CATEGORY_DESCRIPTIONS: dict[Category, str] = {
+    Category.GROCERIES: "Supermarkets and food stores for home cooking",
+    Category.RESTAURANTS: "Eating and drinking out: restaurants, cafes, bars, delivery",
+    Category.TRANSPORT: "Local transit, trains, taxis, fuel, car sharing",
+    Category.HOUSING: "Rent, mortgage payments, home insurance",
+    Category.UTILITIES: "Electricity, gas, water, internet, mobile plans",
+    Category.SUBSCRIPTIONS: "Recurring digital services: streaming, software, memberships",
+    Category.HEALTH: "Pharmacies, doctors, health insurance, fitness",
+    Category.SHOPPING: "Retail goods: clothing, electronics, household items",
+    Category.TRAVEL: "Flights, hotels, holiday bookings",
+    Category.ENTERTAINMENT: "Cinema, concerts, games, events",
+    Category.EDUCATION: "Courses, books, tuition, learning platforms",
+    Category.LOAN_PAYMENT: "Loan installments and credit repayments",
+    Category.FEES: "Bank fees, card fees, interest charges",
+    Category.INCOME: "Salary, refunds, incoming payments for work",
+    Category.TRANSFER: "Transfers between own accounts, ATM withdrawals",
+    Category.OTHER: "Anything that clearly fits no other category",
+}

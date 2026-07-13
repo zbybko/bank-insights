@@ -1,0 +1,128 @@
+{"counterparty": "REWE Markt GmbH", "description": "REWE SAGT DANKE Kartenzahlung", "amount": "-36.95", "currency": "EUR", "label": "groceries"}
+{"counterparty": "REWE Markt GmbH", "description": "REWE SAGT DANKE Kartenzahlung", "amount": "-65.29", "currency": "EUR", "label": "groceries"}
+{"counterparty": "Lidl Vertriebs GmbH", "description": "LIDL DANKT Kartenzahlung", "amount": "-25.32", "currency": "EUR", "label": "groceries"}
+{"counterparty": "Lidl Vertriebs GmbH", "description": "LIDL DANKT Kartenzahlung", "amount": "-82.09", "currency": "EUR", "label": "groceries"}
+{"counterparty": "EDEKA Neukauf", "description": "EDEKA Einkauf Kartenzahlung", "amount": "-78.14", "currency": "EUR", "label": "groceries"}
+{"counterparty": "EDEKA Neukauf", "description": "EDEKA Einkauf Kartenzahlung", "amount": "-74.58", "currency": "EUR", "label": "groceries"}
+{"counterparty": "Asia Markt Dong", "description": "Lebensmittel Einkauf", "amount": "-30.09", "currency": "EUR", "label": "groceries"}
+{"counterparty": "Asia Markt Dong", "description": "Lebensmittel Einkauf", "amount": "-80.50", "currency": "EUR", "label": "groceries"}
+{"counterparty": "Pizzeria Bella Vista", "description": "Restaurant Rechnung", "amount": "-18.44", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Pizzeria Bella Vista", "description": "Restaurant Rechnung", "amount": "-42.42", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Cafe Sonnenschein", "description": "Kartenzahlung Gastro", "amount": "-56.93", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Cafe Sonnenschein", "description": "Kartenzahlung Gastro", "amount": "-52.96", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Lieferando.de", "description": "Bestellung Sushi Palace", "amount": "-24.48", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Lieferando.de", "description": "Bestellung Sushi Palace", "amount": "-25.75", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Burgermeister GmbH", "description": "Kartenzahlung", "amount": "-54.28", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "Burgermeister GmbH", "description": "Kartenzahlung", "amount": "-40.29", "currency": "EUR", "label": "restaurants"}
+{"counterparty": "BVG Berliner Verkehrsbetriebe", "description": "Ticket App Einzelfahrt", "amount": "-105.14", "currency": "EUR", "label": "transport"}
+{"counterparty": "BVG Berliner Verkehrsbetriebe", "description": "Ticket App Einzelfahrt", "amount": "-29.72", "currency": "EUR", "label": "transport"}
+{"counterparty": "Deutsche Bahn AG", "description": "DB Fernverkehr Fahrkarte", "amount": "-50.45", "currency": "EUR", "label": "transport"}
+{"counterparty": "Deutsche Bahn AG", "description": "DB Fernverkehr Fahrkarte", "amount": "-110.32", "currency": "EUR", "label": "transport"}
+{"counterparty": "Bolt Operations", "description": "Bolt Fahrt Innenstadt", "amount": "-27.36", "currency": "EUR", "label": "transport"}
+{"counterparty": "Bolt Operations", "description": "Bolt Fahrt Innenstadt", "amount": "-99.72", "currency": "EUR", "label": "transport"}
+{"counterparty": "Shell Tankstelle", "description": "Kraftstoff Kartenzahlung", "amount": "-83.43", "currency": "EUR", "label": "transport"}
+{"counterparty": "Shell Tankstelle", "description": "Kraftstoff Kartenzahlung", "amount": "-16.68", "currency": "EUR", "label": "transport"}
+{"counterparty": "Hausverwaltung Muster GmbH", "description": "Miete Musterstrasse 1 Dauerauftrag", "amount": "-777.62", "currency": "EUR", "label": "housing"}
+{"counterparty": "Hausverwaltung Muster GmbH", "description": "Miete Musterstrasse 1 Dauerauftrag", "amount": "-835.86", "currency": "EUR", "label": "housing"}
+{"counterparty": "Wohnbau Genossenschaft", "description": "Kaltmiete plus Nebenkosten", "amount": "-1518.92", "currency": "EUR", "label": "housing"}
+{"counterparty": "Wohnbau Genossenschaft", "description": "Kaltmiete plus Nebenkosten", "amount": "-843.58", "currency": "EUR", "label": "housing"}
+{"counterparty": "HUK Coburg", "description": "Hausratversicherung Jahresbeitrag", "amount": "-832.52", "currency": "EUR", "label": "housing"}
+{"counterparty": "HUK Coburg", "description": "Hausratversicherung Jahresbeitrag", "amount": "-1080.07", "currency": "EUR", "label": "housing"}
+{"counterparty": "Vermieter Schulze", "description": "Miete Juli inkl. Stellplatz", "amount": "-1535.01", "currency": "EUR", "label": "housing"}
+{"counterparty": "Vermieter Schulze", "description": "Miete Juli inkl. Stellplatz", "amount": "-1310.23", "currency": "EUR", "label": "housing"}
+{"counterparty": "Vattenfall Europe Sales", "description": "Abschlag Strom", "amount": "-172.37", "currency": "EUR", "label": "utilities"}
+{"counterparty": "Vattenfall Europe Sales", "description": "Abschlag Strom", "amount": "-88.80", "currency": "EUR", "label": "utilities"}
+{"counterparty": "GASAG AG", "description": "Abschlag Erdgas", "amount": "-39.35", "currency": "EUR", "label": "utilities"}
+{"counterparty": "GASAG AG", "description": "Abschlag Erdgas", "amount": "-158.19", "currency": "EUR", "label": "utilities"}
+{"counterparty": "Telekom Deutschland GmbH", "description": "Rechnung Festnetz Internet", "amount": "-132.56", "currency": "EUR", "label": "utilities"}
+{"counterparty": "Telekom Deutschland GmbH", "description": "Rechnung Festnetz Internet", "amount": "-111.33", "currency": "EUR", "label": "utilities"}
+{"counterparty": "Vodafone GmbH", "description": "Mobilfunk Rechnung", "amount": "-156.37", "currency": "EUR", "label": "utilities"}
+{"counterparty": "Vodafone GmbH", "description": "Mobilfunk Rechnung", "amount": "-91.42", "currency": "EUR", "label": "utilities"}
+{"counterparty": "Netflix International", "description": "Netflix.com Mitgliedschaft", "amount": "-25.18", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "Netflix International", "description": "Netflix.com Mitgliedschaft", "amount": "-6.62", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "Spotify AB", "description": "Spotify Premium", "amount": "-17.37", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "Spotify AB", "description": "Spotify Premium", "amount": "-7.06", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "PAYPAL *ADOBE", "description": "Creative Cloud Abo", "amount": "-22.60", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "PAYPAL *ADOBE", "description": "Creative Cloud Abo", "amount": "-25.78", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "Apple Services", "description": "iCloud Speicher 200GB", "amount": "-6.18", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "Apple Services", "description": "iCloud Speicher 200GB", "amount": "-6.61", "currency": "EUR", "label": "subscriptions"}
+{"counterparty": "Apotheke am Markt", "description": "Kartenzahlung Apotheke", "amount": "-45.33", "currency": "EUR", "label": "health"}
+{"counterparty": "Apotheke am Markt", "description": "Kartenzahlung Apotheke", "amount": "-119.22", "currency": "EUR", "label": "health"}
+{"counterparty": "Techniker Krankenkasse", "description": "Beitrag freiwillige Versicherung", "amount": "-88.99", "currency": "EUR", "label": "health"}
+{"counterparty": "Techniker Krankenkasse", "description": "Beitrag freiwillige Versicherung", "amount": "-134.04", "currency": "EUR", "label": "health"}
+{"counterparty": "Urban Sports Club", "description": "Mitgliedschaft L", "amount": "-60.26", "currency": "EUR", "label": "health"}
+{"counterparty": "Urban Sports Club", "description": "Mitgliedschaft L", "amount": "-33.33", "currency": "EUR", "label": "health"}
+{"counterparty": "Zahnarztpraxis Dr. Weber", "description": "Rechnung Zahnreinigung", "amount": "-139.72", "currency": "EUR", "label": "health"}
+{"counterparty": "Zahnarztpraxis Dr. Weber", "description": "Rechnung Zahnreinigung", "amount": "-57.54", "currency": "EUR", "label": "health"}
+{"counterparty": "Zalando SE", "description": "Bestellung Bekleidung", "amount": "-230.47", "currency": "EUR", "label": "shopping"}
+{"counterparty": "Zalando SE", "description": "Bestellung Bekleidung", "amount": "-47.17", "currency": "EUR", "label": "shopping"}
+{"counterparty": "Amazon EU S.a.r.L.", "description": "Amazon Marketplace Bestellung", "amount": "-182.52", "currency": "EUR", "label": "shopping"}
+{"counterparty": "Amazon EU S.a.r.L.", "description": "Amazon Marketplace Bestellung", "amount": "-87.34", "currency": "EUR", "label": "shopping"}
+{"counterparty": "MediaMarkt", "description": "Kartenzahlung Elektronik", "amount": "-27.05", "currency": "EUR", "label": "shopping"}
+{"counterparty": "MediaMarkt", "description": "Kartenzahlung Elektronik", "amount": "-75.77", "currency": "EUR", "label": "shopping"}
+{"counterparty": "IKEA Deutschland", "description": "Einrichtung Kartenzahlung", "amount": "-109.89", "currency": "EUR", "label": "shopping"}
+{"counterparty": "IKEA Deutschland", "description": "Einrichtung Kartenzahlung", "amount": "-147.07", "currency": "EUR", "label": "shopping"}
+{"counterparty": "Ryanair Ltd", "description": "Flugbuchung FR Buchungscode", "amount": "-294.87", "currency": "EUR", "label": "travel"}
+{"counterparty": "Ryanair Ltd", "description": "Flugbuchung FR Buchungscode", "amount": "-216.25", "currency": "EUR", "label": "travel"}
+{"counterparty": "Booking.com BV", "description": "Hotel Reservierung Prag", "amount": "-303.01", "currency": "EUR", "label": "travel"}
+{"counterparty": "Booking.com BV", "description": "Hotel Reservierung Prag", "amount": "-363.04", "currency": "EUR", "label": "travel"}
+{"counterparty": "Airbnb Payments", "description": "Unterkunft Wochenende", "amount": "-403.55", "currency": "EUR", "label": "travel"}
+{"counterparty": "Airbnb Payments", "description": "Unterkunft Wochenende", "amount": "-437.20", "currency": "EUR", "label": "travel"}
+{"counterparty": "Lufthansa AG", "description": "Flugticket Economy", "amount": "-79.40", "currency": "EUR", "label": "travel"}
+{"counterparty": "Lufthansa AG", "description": "Flugticket Economy", "amount": "-482.19", "currency": "EUR", "label": "travel"}
+{"counterparty": "CineStar Kino", "description": "Kinokarten Kartenzahlung", "amount": "-50.01", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "CineStar Kino", "description": "Kinokarten Kartenzahlung", "amount": "-76.59", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "PAYPAL *STEAM GAMES", "description": "Steam Purchase", "amount": "-40.81", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "PAYPAL *STEAM GAMES", "description": "Steam Purchase", "amount": "-8.89", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "Eventim AG", "description": "Konzertkarten Bestellung", "amount": "-33.73", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "Eventim AG", "description": "Konzertkarten Bestellung", "amount": "-16.47", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "Nintendo of Europe", "description": "eShop Guthaben", "amount": "-42.83", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "Nintendo of Europe", "description": "eShop Guthaben", "amount": "-78.01", "currency": "EUR", "label": "entertainment"}
+{"counterparty": "Udemy Inc", "description": "Kurs Python fuer Fortgeschrittene", "amount": "-161.32", "currency": "EUR", "label": "education"}
+{"counterparty": "Udemy Inc", "description": "Kurs Python fuer Fortgeschrittene", "amount": "-32.25", "currency": "EUR", "label": "education"}
+{"counterparty": "Thalia Buchhandlung", "description": "Fachbuch Kartenzahlung", "amount": "-62.99", "currency": "EUR", "label": "education"}
+{"counterparty": "Thalia Buchhandlung", "description": "Fachbuch Kartenzahlung", "amount": "-145.95", "currency": "EUR", "label": "education"}
+{"counterparty": "Volkshochschule Mitte", "description": "Kursgebuehr Deutsch B2", "amount": "-87.92", "currency": "EUR", "label": "education"}
+{"counterparty": "Volkshochschule Mitte", "description": "Kursgebuehr Deutsch B2", "amount": "-150.20", "currency": "EUR", "label": "education"}
+{"counterparty": "Coursera Inc", "description": "Jahresabo Spezialisierung", "amount": "-39.78", "currency": "EUR", "label": "education"}
+{"counterparty": "Coursera Inc", "description": "Jahresabo Spezialisierung", "amount": "-61.82", "currency": "EUR", "label": "education"}
+{"counterparty": "Santander Consumer Bank", "description": "Ratenkredit Vertrag Rate 14 von 36", "amount": "-387.16", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "Santander Consumer Bank", "description": "Ratenkredit Vertrag Rate 14 von 36", "amount": "-181.04", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "ING DiBa AG", "description": "Kreditrate Autofinanzierung", "amount": "-374.57", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "ING DiBa AG", "description": "Kreditrate Autofinanzierung", "amount": "-149.47", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "Klarna Bank AB", "description": "Ratenkauf Rate 3 von 6", "amount": "-217.13", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "Klarna Bank AB", "description": "Ratenkauf Rate 3 von 6", "amount": "-212.24", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "Targobank AG", "description": "Darlehensrate monatlich", "amount": "-141.43", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "Targobank AG", "description": "Darlehensrate monatlich", "amount": "-113.13", "currency": "EUR", "label": "loan_payment"}
+{"counterparty": "Sparkasse Berlin", "description": "Entgeltabrechnung Kontofuehrung", "amount": "-8.58", "currency": "EUR", "label": "fees"}
+{"counterparty": "Sparkasse Berlin", "description": "Entgeltabrechnung Kontofuehrung", "amount": "-8.04", "currency": "EUR", "label": "fees"}
+{"counterparty": "Revolut Ltd", "description": "Metal plan fee", "amount": "-7.83", "currency": "EUR", "label": "fees"}
+{"counterparty": "Revolut Ltd", "description": "Metal plan fee", "amount": "-2.83", "currency": "EUR", "label": "fees"}
+{"counterparty": "Sparkasse Berlin", "description": "Entgelt Kreditkarte Jahrespreis", "amount": "-4.83", "currency": "EUR", "label": "fees"}
+{"counterparty": "Sparkasse Berlin", "description": "Entgelt Kreditkarte Jahrespreis", "amount": "-3.13", "currency": "EUR", "label": "fees"}
+{"counterparty": "Barclays Bank", "description": "Zinsbelastung Verfuegungsrahmen", "amount": "-5.66", "currency": "EUR", "label": "fees"}
+{"counterparty": "Barclays Bank", "description": "Zinsbelastung Verfuegungsrahmen", "amount": "-13.60", "currency": "EUR", "label": "fees"}
+{"counterparty": "Musterfirma GmbH", "description": "Gehalt Lohn Abrechnung", "amount": "640.71", "currency": "EUR", "label": "income"}
+{"counterparty": "Musterfirma GmbH", "description": "Gehalt Lohn Abrechnung", "amount": "1565.25", "currency": "EUR", "label": "income"}
+{"counterparty": "Finanzamt Berlin", "description": "Steuererstattung Einkommensteuer", "amount": "2635.64", "currency": "EUR", "label": "income"}
+{"counterparty": "Finanzamt Berlin", "description": "Steuererstattung Einkommensteuer", "amount": "490.78", "currency": "EUR", "label": "income"}
+{"counterparty": "Kunde Weber Consulting", "description": "Rechnung 2026-014 Freelance", "amount": "468.08", "currency": "EUR", "label": "income"}
+{"counterparty": "Kunde Weber Consulting", "description": "Rechnung 2026-014 Freelance", "amount": "1773.23", "currency": "EUR", "label": "income"}
+{"counterparty": "Amazon EU S.a.r.L.", "description": "Erstattung Ruecksendung", "amount": "3180.10", "currency": "EUR", "label": "income"}
+{"counterparty": "Amazon EU S.a.r.L.", "description": "Erstattung Ruecksendung", "amount": "2486.44", "currency": "EUR", "label": "income"}
+{"counterparty": "Max Mustermann", "description": "Eigenuebertrag Sparkonto", "amount": "-313.49", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Max Mustermann", "description": "Eigenuebertrag Sparkonto", "amount": "-30.36", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Sparkasse Geldautomat", "description": "Bargeldauszahlung GA", "amount": "-247.17", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Sparkasse Geldautomat", "description": "Bargeldauszahlung GA", "amount": "-61.80", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Revolut Ltd", "description": "Top-Up via bank transfer", "amount": "-272.59", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Revolut Ltd", "description": "Top-Up via bank transfer", "amount": "-485.22", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Trade Republic Bank", "description": "Uebertrag Verrechnungskonto", "amount": "-197.43", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Trade Republic Bank", "description": "Uebertrag Verrechnungskonto", "amount": "-267.05", "currency": "EUR", "label": "transfer"}
+{"counterparty": "Stadt Berlin Buergeramt", "description": "Gebuehr Personalausweis", "amount": "-66.24", "currency": "EUR", "label": "other"}
+{"counterparty": "Stadt Berlin Buergeramt", "description": "Gebuehr Personalausweis", "amount": "-29.96", "currency": "EUR", "label": "other"}
+{"counterparty": "Deutsche Post AG", "description": "Porto Einschreiben", "amount": "-70.41", "currency": "EUR", "label": "other"}
+{"counterparty": "Deutsche Post AG", "description": "Porto Einschreiben", "amount": "-39.56", "currency": "EUR", "label": "other"}
+{"counterparty": "Fundgrube Kiezflohmarkt", "description": "Kartenzahlung", "amount": "-75.18", "currency": "EUR", "label": "other"}
+{"counterparty": "Fundgrube Kiezflohmarkt", "description": "Kartenzahlung", "amount": "-62.13", "currency": "EUR", "label": "other"}
+{"counterparty": "Tierarztpraxis Nord", "description": "Behandlung Kater Findus", "amount": "-17.07", "currency": "EUR", "label": "other"}
+{"counterparty": "Tierarztpraxis Nord", "description": "Behandlung Kater Findus", "amount": "-56.46", "currency": "EUR", "label": "other"}
