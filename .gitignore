@@ -1,0 +1,27 @@
+# Real bank data lives here — NEVER committed (see CLAUDE.md rule 2)
+data/
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
