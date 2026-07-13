@@ -27,7 +27,8 @@ jobs:
         run: mypy bank_insights tests
       - name: Test
         run: pytest
-      - name: Demo data is reproducible
+      - name: Demo data and eval set are reproducible
         run: |
           python scripts/generate_demo_data.py
-          git diff --exit-code demo_data/
+          python scripts/generate_eval_set.py
+          git diff --exit-code demo_data/ eval/
